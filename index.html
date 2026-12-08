@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RepSync | Fitness Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">Rep<span>Sync.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#workouts">Workouts</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#tracker">Record Workout</a></li>
+            </ul>
+
+            <a href="#tracker" class="nav-btn">Get Started ↗</a>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="tag">YOUR FITNESS JOURNEY STARTS HERE</span>
+
+            <h1>
+                BUILD STRENGTH.<br>
+                TRACK <span>PROGRESS.</span><br>
+                REPEAT.
+            </h1>
+
+            <p>
+                Your fitness journey deserves more than just motivation.
+                Track your workouts, monitor your progress and reach
+                your fitness goals with RepSync.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#tracker" class="primary-btn">Start Tracking ↗</a>
+                <a href="#about" class="secondary-btn">Explore More</a>
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+                    <h3>100%</h3>
+                    <p>Dedication</p>
+                </div>
+
+                <div>
+                    <h3>24/7</h3>
+                    <p>Track Progress</p>
+                </div>
+
+                <div>
+                    <h3>1 Goal</h3>
+                    <p>Become Better</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1000" alt="Modern gym">
+
+            <div class="image-label">
+                <span>01 / FITNESS</span>
+                <h3>Stronger Every Day.</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="about">
+
+        <div class="section-heading">
+
+            <span class="tag">ABOUT REPSYNC</span>
+
+            <h2>
+                YOUR FITNESS.<br>
+                YOUR <span>RULES.</span>
+            </h2>
+
+        </div>
+
+        <div class="about-content">
+
+            <p>
+                RepSync is a simple and effective fitness tracking website
+                designed to help you stay consistent with your workouts.
+                Record your daily exercises, track workout duration and
+                monitor your fitness goals all in one place.
+            </p>
+
+            <a href="#features" class="text-link">
+                Discover Our Features ↗
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- WORKOUT CATEGORIES -->
+    <section class="workouts section" id="workouts">
+
+        <div class="section-title">
+
+            <div>
+                <span class="tag">STAY ACTIVE</span>
+                <h2>EXPLORE YOUR <span>WORKOUTS.</span></h2>
+            </div>
+
+            <p>Every rep counts. Every minute matters.</p>
+
+        </div>
+
+
+        <div class="workout-grid">
+
+            <!-- STRENGTH -->
+            <div class="workout-card" data-category="strength" tabindex="0" role="button"
+                aria-label="Explore strength exercises">
+
+                <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=700" alt="Strength training">
+
+                <div class="card-content">
+
+                    <span>01 / BUILD MUSCLE</span>
+
+                    <h3>Strength Training</h3>
+
+                    <p>
+                        Build strength and develop your muscles
+                        through consistent training.
+                    </p>
+
+                    <span class="explore-link">
+                        Explore Exercises ↗
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARDIO -->
+            <div class="workout-card" data-category="cardio" tabindex="0" role="button"
+                aria-label="Explore cardio exercises">
+
+                <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=700" alt="Cardio workout">
+
+                <div class="card-content">
+
+                    <span>02 / IMPROVE ENDURANCE</span>
+
+                    <h3>Cardio Training</h3>
+
+                    <p>
+                        Improve stamina, endurance and overall
+                        cardiovascular fitness.
+                    </p>
+
+                    <span class="explore-link">
+                        Explore Exercises ↗
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- FLEXIBILITY -->
+            <div class="workout-card" data-category="flexibility" tabindex="0" role="button"
+                aria-label="Explore flexibility exercises">
+
+                <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=700"
+                    alt="Flexibility training">
+
+                <div class="card-content">
+
+                    <span>03 / STAY FLEXIBLE</span>
+
+                    <h3>Flexibility</h3>
+
+                    <p>
+                        Improve flexibility, balance and recovery
+                        through regular movement.
+                    </p>
+
+                    <span class="explore-link">
+                        Explore Exercises ↗
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXERCISE LIBRARY -->
+    <section class="exercise-library section" id="exerciseLibrary" hidden>
+
+        <div class="exercise-heading">
+
+            <span class="tag">CHOOSE YOUR EXERCISE</span>
+
+            <h2 id="exerciseTitle">
+                STRENGTH <span>EXERCISES.</span>
+            </h2>
+
+            <p id="exerciseDescription">
+                Choose an exercise to add to your workout.
+            </p>
+
+        </div>
+
+        <div class="exercise-grid" id="exerciseGrid"></div>
+
+        <button class="secondary-btn back-btn" id="backBtn">
+            ← Back to Workout Categories
+        </button>
+
+    </section>
+
+
+    <!-- FEATURES SECTION -->
+    <section class="features section" id="features">
+
+        <div class="section-heading">
+
+            <span class="tag">WHY REPSYNC?</span>
+
+            <h2>
+                EVERYTHING YOU NEED<br>
+                TO <span>STAY CONSISTENT.</span>
+            </h2>
+
+        </div>
+
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">✚</div>
+                <h3>Record Workouts</h3>
+                <p>
+                    Add your daily exercises and keep your
+                    fitness activities organized.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">◷</div>
+                <h3>Track Duration</h3>
+                <p>
+                    Record exercise duration and calculate
+                    your total workout time.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">◎</div>
+                <h3>Set Daily Goals</h3>
+                <p>
+                    Create daily workout targets and work
+                    towards achieving them.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">↗</div>
+                <h3>Monitor Progress</h3>
+                <p>
+                    Check your workout history and see
+                    how far you have progressed.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WORKOUT TRACKER -->
+    <section class="tracker-section section" id="tracker">
+
+        <div class="tracker-heading">
+
+            <span class="tag">YOUR FITNESS DASHBOARD</span>
+
+            <h2>
+                TRACK YOUR <span>DAILY WORKOUTS.</span>
+            </h2>
+
+            <p>
+                Record your exercises, set your goals and monitor your progress.
+            </p>
+
+        </div>
+
+
+        <!-- STATISTICS -->
+        <div class="stats-grid">
+
+            <div class="stat-card">
+                <span>Total Workout Time</span>
+                <h3 id="totalTime">0 min</h3>
+                <p>Your total exercise duration</p>
+            </div>
+
+            <div class="stat-card">
+                <span>Exercises Completed</span>
+                <h3 id="totalExercises">0</h3>
+                <p>Exercises recorded today</p>
+            </div>
+
+            <div class="stat-card">
+                <span>Daily Goal</span>
+                <h3 id="goalDisplay">60 min</h3>
+                <p>Your daily workout target</p>
+            </div>
+
+            <div class="stat-card">
+                <span>Goal Progress</span>
+                <h3 id="progressText">0%</h3>
+                <p>Your daily goal completion</p>
+            </div>
+
+        </div>
+
+
+        <!-- TRACKER FORMS -->
+        <div class="tracker-grid">
+
+
+            <!-- RECORD WORKOUT FORM -->
+            <div class="tracker-card">
+
+                <h3>Record Workout</h3>
+
+                <p class="card-description">
+                    Add your daily exercise details.
+                </p>
+
+                <form id="workoutForm">
+
+                    <label for="exerciseName">
+                        Exercise Name
+                    </label>
+
+                    <input type="text" id="exerciseName" placeholder="e.g. Push-ups" required>
+
+                    <label for="workoutDate">
+                        Workout Date
+                    </label>
+
+                    <input type="date" id="workoutDate" required>
+
+                    <label for="duration">
+                        Duration (Minutes)
+                    </label>
+
+                    <input type="number" id="duration" placeholder="e.g. 30" min="1" step="1" required>
+
+                    <button type="submit" class="primary-btn">
+                        + Record Workout
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- DAILY GOAL FORM -->
+            <div class="tracker-card">
+
+                <h3>Set Daily Goal</h3>
+
+                <p class="card-description">
+                    Choose your daily workout target.
+                </p>
+
+                <form id="goalForm">
+
+                    <label for="dailyGoal">
+                        Workout Goal (Minutes)
+                    </label>
+
+                    <input type="number" id="dailyGoal" placeholder="e.g. 60" min="1" step="1" required>
+
+                    <button type="submit" class="primary-btn">
+                        Save Daily Goal
+                    </button>
+
+                </form>
+
+
+                <!-- PROGRESS -->
+                <div class="goal-progress">
+
+                    <div class="progress-heading">
+
+                        <span>Daily Progress</span>
+
+                        <span id="progressLabel">
+                            0 / 60 min
+                        </span>
+
+                    </div>
+
+                    <div class="progress-bar">
+
+                        <div class="progress-fill" id="progressFill">
+                        </div>
+
+                    </div>
+
+                    <p id="goalMessage">
+                        Start your workout to make progress!
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- WORKOUT HISTORY -->
+        <div class="history-section">
+
+            <div class="history-heading">
+
+                <div>
+                    <span class="tag">YOUR ACTIVITY</span>
+                    <h3>Workout History</h3>
+                </div>
+
+                <span class="history-count" id="historyCount">
+                    0 Workouts
+                </span>
+
+            </div>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Exercise</th>
+                            <th>Date</th>
+                            <th>Duration</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="workoutList">
+
+                        <tr>
+                            <td colspan="4" class="empty-message">
+                                No workouts recorded yet.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <a href="#home" class="logo">
+                Rep<span>Sync.</span>
+            </a>
+
+            <p>Consistency creates progress.</p>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#workouts">Workouts</a>
+                <a href="#features">Features</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © <span id="year"></span> RepSync. All Rights Reserved.
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
